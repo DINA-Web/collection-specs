@@ -375,8 +375,9 @@ components:
               description: Is the item defined and controlled by the system.
             position:
               type: integer
+              nullable: true
               minimum: 1
-              description: 1-based user-defined position of the item within its controlled vocabulary. Required when the vocabulary is ordered and not allowed otherwise.
+              description: 1-based user-defined position within the controlled vocabulary. Required when the vocabulary is ordered; omitted or null otherwise.
             vocabularyElementType:
               description: type of the vocabulary element
               enum: [
