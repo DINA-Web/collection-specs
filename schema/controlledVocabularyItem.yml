@@ -373,6 +373,10 @@ components:
             systemDefined:
               type: boolean
               description: Is the item defined and controlled by the system.
+            position:
+              type: integer
+              minimum: 1
+              description: 1-based user-defined position of the item within its controlled vocabulary. Required when the vocabulary is ordered and not allowed otherwise.
             vocabularyElementType:
               description: type of the vocabulary element
               enum: [

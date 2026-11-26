@@ -369,6 +369,10 @@ components:
                 MANAGED_ATTRIBUTE,
                 SYSTEM
               ]
+            ordered:
+              type: boolean
+              default: false
+              description: Whether the controlled vocabulary items have user-defined positions. This value is immutable after creation.
             vocabClass:
               type: string
               description: class of the controlled vocabulary
