@@ -703,6 +703,15 @@ components:
         materialSampleState:
           type: string
           nullable: true
+          description: The physical condition or state of the material sample. This is distinct from disposition, which describes the sample's current availability or use status.
+          minLength: 0
+          maxLength: 50
+        disposition:
+          type: string
+          nullable: true
+          description: The current state of the material sample with respect to its availability for use, as defined by Darwin Core. This is distinct from materialSampleState, which describes the sample's physical condition. https://dwc.tdwg.org/list/#dwc_disposition
+          minLength: 0
+          maxLength: 50
         materialSampleRemarks:
           type: string
           nullable: true
